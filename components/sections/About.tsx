@@ -1,4 +1,3 @@
-
 const expertise = [
   "JavaScript",
   "TypeScript",
@@ -36,6 +35,25 @@ const approaches = [
   "Responsive First Design",
   "User-Friendly Experience",
   "Performance & Optimization",
+];
+
+const helpItems = [
+  {
+    number: "01",
+    text: "Developing business websites and high-converting landing pages",
+  },
+  {
+    number: "02",
+    text: "Building custom web platforms for institutes and organizations",
+  },
+  {
+    number: "03",
+    text: "Creating dynamic dashboards and web applications",
+  },
+  {
+    number: "04",
+    text: "Converting Figma designs into fully responsive, functional websites",
+  },
 ];
 
 export default function About() {
@@ -102,6 +120,30 @@ export default function About() {
                 skills, and build projects to turn what I
                 learn into practical experience.
               </p>
+            </div>
+
+            <div className="about-block help-block">
+              <span className="about-subtitle">
+                HOW CAN I HELP YOU
+              </span>
+
+              <h3>
+                Let's build something
+                <span className="gradient-text">
+                  {" "}great together.
+                </span>
+              </h3>
+
+              <div className="help-list">
+                {helpItems.map((item) => (
+                  <div className="help-item" key={item.number}>
+                    <span className="help-number">
+                      {item.number}
+                    </span>
+                    <p>{item.text}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
