@@ -76,7 +76,7 @@ export default function About() {
               </h3>
 
               <p>
-                I am MD Israfil, a MERN-Stack Web Developer
+                I am Israfil, a MERN-Stack Web Developer
                 passionate about creating modern, responsive,
                 and user-friendly web applications. I enjoy
                 transforming ideas into functional digital
