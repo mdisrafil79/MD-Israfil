@@ -592,14 +592,12 @@ img {
 /* =================================
    ABOUT SECTION
 ================================= */
-
 .about {
   position: relative;
   overflow: hidden;
 }
 
 /* Section Heading */
-
 .about-heading {
   text-align: center;
   max-width: 650px;
@@ -625,7 +623,6 @@ img {
 }
 
 /* Main Layout */
-
 .about-main {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -634,7 +631,6 @@ img {
 }
 
 /* Introduction & Journey */
-
 .about-intro {
   display: flex;
   flex-direction: column;
@@ -657,13 +653,51 @@ img {
   line-height: 1.9;
 }
 
-.journey-block {
+.journey-block,
+.help-block {
   padding-top: 30px;
   border-top: 1px solid var(--border);
 }
 
-/* Right Side Cards */
+/* How Can I Help You */
+.help-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
 
+.help-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.help-item:hover {
+  border-color: rgba(50, 214, 165, 0.35);
+  transform: translateX(4px);
+}
+
+.help-number {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  padding-top: 1px;
+}
+
+.help-item p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Right Side Cards */
 .about-details {
   display: flex;
   flex-direction: column;
@@ -683,7 +717,6 @@ img {
 }
 
 /* Services */
-
 .services-list {
   display: flex;
   flex-direction: column;
@@ -718,7 +751,6 @@ img {
 }
 
 /* Working Approach */
-
 .approach-card h3 {
   font-size: 21px;
   margin-top: 3px;
@@ -743,10 +775,8 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-
   min-width: 20px;
   height: 20px;
-
   border-radius: 50%;
   background: rgba(50, 214, 165, 0.12);
   color: var(--primary);
@@ -754,11 +784,9 @@ img {
 }
 
 /* Technical Expertise */
-
 .expertise {
   margin-top: 65px;
   padding: 30px;
-
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -780,16 +808,12 @@ img {
 
 .expertise-tag {
   padding: 10px 18px;
-
   border: 1px solid var(--border);
   border-radius: 8px;
-
   background: var(--background-secondary);
   color: var(--text-secondary);
-
   font-size: 13px;
   font-weight: 500;
-
   transition: all 0.3s ease;
 }
 
@@ -802,7 +826,6 @@ img {
 /* =================================
    ABOUT RESPONSIVE
 ================================= */
-
 @media (max-width: 900px) {
   .about-main {
     grid-template-columns: 1fr;
@@ -821,6 +844,10 @@ img {
 
   .about-card {
     padding: 22px;
+  }
+
+  .help-item {
+    padding: 12px 14px;
   }
 
   .approach-list {
