@@ -38,6 +38,7 @@ const skillCategories = [
       { name: "VS Code", icon: "vscode/vscode-original.svg" },
       { name: "Vite", icon: "vite/vite-original.svg" },
       { name: "Vercel", icon: "vercel/vercel-original.svg" },
+      { name: "Netlify", icon: "netlify/netlify-original.svg"}, 
     ],
   },
 ];
