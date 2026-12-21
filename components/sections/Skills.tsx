@@ -27,6 +27,10 @@ const skillCategories = [
       { name: "Tailwind CSS", icon: "tailwindcss/tailwindcss-original.svg" },
       { name: "Bootstrap", icon: "bootstrap/bootstrap-original.svg" },
       { name: "Shadcn UI", icon: "react/react-original.svg" },
+      { name: "Sass", icon: "sass/sass-original.svg" },
+      { name: "DaisyUI", icon: "daisyui/daisyui-original.svg" },
+      { name: "HeroUI", icon: "heroui/heroui-original.svg" },
+      { name: "Material UI", icon: "materialui/materialui-original.svg" },
     ],
   },
   {
