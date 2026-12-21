@@ -19,7 +19,8 @@ const skillCategories = [
       { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
       { name: "Express.js", icon: "express/express-original.svg" },
       { name: "MongoDB", icon: "mongodb/mongodb-original.svg" },
-      { name: "Better Auth", icon: "betterauth/betterauth-original.svg" },
+      { name: "Better Auth", icon: "better-auth/better-auth.svg" },
+      { name: "API", icon: "api/api-original.svg" },
     ],
   },
   {
