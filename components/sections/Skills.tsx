@@ -28,7 +28,7 @@ const skillCategories = [
       { name: "Bootstrap", icon: "bootstrap/bootstrap-original.svg" },
       { name: "Shadcn UI", icon: "react/react-original.svg" },
       { name: "Sass", icon: "sass/sass-original.svg" },
-      { name: "DaisyUI", icon: "https://img.daisyui.com/images/daisyui-logo/daisyui-logomark.svg" },
+      { name: "DaisyUI", icon: "https://cdn.simpleicons.org/daisyui/1AD1A5" },
       { name: "HeroUI", icon: "https://cdn.simpleicons.org/heroui" }
       { name: "Material UI", icon: "materialui/materialui-original.svg" },
     ],
