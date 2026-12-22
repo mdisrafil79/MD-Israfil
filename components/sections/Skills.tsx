@@ -19,8 +19,6 @@ const skillCategories = [
       { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
       { name: "Express.js", icon: "express/express-original.svg" },
       { name: "MongoDB", icon: "mongodb/mongodb-original.svg" },
-      { name: "Better Auth", icon: "better-auth/better-auth.svg" },
-      { name: "API", icon: "api/api-original.svg" },
     ],
   },
   {
@@ -30,8 +28,6 @@ const skillCategories = [
       { name: "Bootstrap", icon: "bootstrap/bootstrap-original.svg" },
       { name: "Shadcn UI", icon: "react/react-original.svg" },
       { name: "Sass", icon: "sass/sass-original.svg" },
-      { name: "DaisyUI", icon: "https://cdn.simpleicons.org/daisyui/1AD1A5" },
-      { name: "HeroUI", icon: "https://cdn.simpleicons.org/heroui" }
       { name: "Material UI", icon: "materialui/materialui-original.svg" },
     ],
   },
