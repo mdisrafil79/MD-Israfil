@@ -128,7 +128,7 @@ export default function About() {
               </span>
 
               <h3>
-                Let's build something
+                Let&apos;s build something
                 <span className="gradient-text">
                   {" "}great together.
                 </span>

@@ -17,36 +17,9 @@ const projects = [
     description:
       "A fantasy cricket app where users pick players within a coin budget and build their dream squad.",
     image: "/images/projects/project-2.png",
-    technologies: ["React.js", "Node.js", "Typescript", "Tailwondcss"],
+    technologies: ["React.js", "Node.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/mdisrafil79/BPL-Dream",
     live: "https://ultimate-dream-11cricket-team.netlify.app/",
-  },
-  {
-    name: "Project Three",
-    description:
-      "An intuitive web application designed with modern UI components and optimized user experience.",
-    image: "/images/projects/project-3.png",
-    technologies: ["React.js", "Express.js", "MongoDB"],
-    github: "https://github.com/",
-    live: "https://example.com",
-  },
-  {
-    name: "Project Four",
-    description:
-      "A responsive digital solution developed using modern web technologies and clean coding practices.",
-    image: "/images/projects/project-4.png",
-    technologies: ["Next.js", "TypeScript", "CSS"],
-    github: "https://github.com/",
-    live: "https://example.com",
-  },
-  {
-    name: "Project Five",
-    description:
-      "A user-focused application combining functionality, performance, and a clean modern interface.",
-    image: "/images/projects/project-5.png",
-    technologies: ["React.js", "Node.js", "MongoDB"],
-    github: "https://github.com/",
-    live: "https://example.com",
   },
 ];
 
