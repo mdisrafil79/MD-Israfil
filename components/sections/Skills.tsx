@@ -19,6 +19,8 @@ const skillCategories = [
       { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
       { name: "Express.js", icon: "express/express-original.svg" },
       { name: "MongoDB", icon: "mongodb/mongodb-original.svg" },
+      { name: "Better Auth", iconText: "BA" },
+      { name: "REST API", icon: "swagger/swagger-original.svg" },
     ],
   },
   {
@@ -29,6 +31,8 @@ const skillCategories = [
       { name: "Shadcn UI", icon: "react/react-original.svg" },
       { name: "Sass", icon: "sass/sass-original.svg" },
       { name: "Material UI", icon: "materialui/materialui-original.svg" },
+      { name: "DaisyUI", iconText: "DA" },
+      { name: "HeroUI", iconText: "HU" },
     ],
   },
   {
@@ -79,13 +83,19 @@ export default function Skills() {
                   <div className="skill-item" key={skill.name}>
 
                     <div className="skill-icon">
-                      <Image
-                        src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}`}
-                        alt={skill.name}
-                        width={25}
-                        height={25}
-                        unoptimized
-                      />
+                      {"icon" in skill ? (
+                        <Image
+                          src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}`}
+                          alt={skill.name}
+                          width={25}
+                          height={25}
+                          unoptimized
+                        />
+                      ) : (
+                        <span className="skill-icon-text" aria-hidden="true">
+                          {skill.iconText}
+                        </span>
+                      )}
                     </div>
 
                     <span className="skill-name">

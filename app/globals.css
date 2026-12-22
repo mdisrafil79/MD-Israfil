@@ -988,6 +988,21 @@ img {
   object-fit: contain;
 }
 
+.skill-icon-text {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(50, 214, 165, 0.45);
+  border-radius: 6px;
+  color: var(--primary);
+  background: rgba(50, 214, 165, 0.08);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+
 /* Skill Name */
 
 .skill-name {
