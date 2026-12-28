@@ -4,6 +4,15 @@ import { useState } from "react";
 
 const projects = [
   {
+    name: "Money Tab",
+    description:
+      "MoneyTab is A bilingual (English/Bangla) personal finance tracker with dashboard, calendar, daily/monthly reports, multi-account management, transfers, loan tracking, search, filters, and bookmarks. Built with a reusable component structure and shared calculation logic, planned for future conversion into a mobile app.",
+    image: "/images/projects/project-1.png",
+    technologies: ["Next.js", "Node.js", "JavaScript", "Tailwind CSS"],
+    github: "https://github.com/mdisrafil79/Money-Tab",
+    live: "https://money-tab-w.vercel.app/",
+  },
+  {
     name: "Dev Stack",
     description:
       "A web app to explore and compare frontend, backend, database, and tooling technologies, and build your ideal tech stack.",
