@@ -22,15 +22,6 @@ const projects = [
     live: "https://drtanbir.netlify.app/",
   },
   {
-    name: "Dev Stack",
-    description:
-      "A web app to explore and compare frontend, backend, database, and tooling technologies, and build your ideal tech stack.",
-    image: "/images/projects/project-2.png",
-    technologies: ["React.js", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/mdisrafil79/Dev-Stack",
-    live: "https://dev-stack-web26.vercel.app/",
-  },
-  {
     name: "BPL Dream",
     description:
       "A fantasy cricket app where users pick players within a coin budget and build their dream squad.",
