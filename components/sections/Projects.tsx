@@ -13,6 +13,15 @@ const projects = [
     live: "https://money-tab-w.vercel.app/",
   },
   {
+    name: "Doctor Appoinment",
+    description:
+      "Dr. Tanvir Ahmed Dental Care & Appointment Platform A modern, bilingual (Bangla & English) healthcare web application built with Next.js for a dental specialist. It showcases detailed dental treatments with transparent pricing, chamber schedules, patient testimonials, and features an interactive appointment booking system for both in-clinic visits and online video consultations.",
+    image: "/images/projects/project-2.png",
+    technologies: ["Next.js", "Node.js", "TypeScript", "Tailwind CSS"],
+    github: "https://github.com/mdisrafil79/dentist-app",
+    live: "https://drtanbir.netlify.app/",
+  },
+  {
     name: "Dev Stack",
     description:
       "A web app to explore and compare frontend, backend, database, and tooling technologies, and build your ideal tech stack.",
